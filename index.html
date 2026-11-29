@@ -357,6 +357,7 @@
     .cat-social { --accent: var(--teal); }
     .cat-games  { --accent: var(--gold); }
     .cat-mac    { --accent: var(--violet); }
+    .cat-phone  { --accent: #4CE3A6; }
 
     .cat-head {
       display: flex;
@@ -637,6 +638,7 @@
         <a href="#social">Social</a>
         <a href="#games">Games</a>
         <a href="#mac">Mac apps</a>
+        <a href="#phone">Phone utilities</a>
         <a href="mailto:contact@azentix.net">Contact</a>
       </nav>
     </div>
@@ -664,6 +666,9 @@
           </a>
           <a class="chip cat-mac" href="#mac">
             <span class="dot"></span> Mac apps <span class="count">2</span>
+          </a>
+          <a class="chip cat-phone" href="#phone">
+            <span class="dot"></span> Phone utilities <span class="count">1</span>
           </a>
         </div>
 
@@ -817,6 +822,34 @@
           </div>
         </div>
 
+
+        <!-- Phone utilities -->
+        <div class="cat cat-phone" id="phone">
+          <div class="cat-head">
+            <h2>Phone utilities</h2>
+            <p>Check-ups for your phone. No account, no tracking.</p>
+          </div>
+          <div class="cards">
+            <a class="card" href="/vitals/">
+              <div class="card-head">
+                <div class="icon icon--bleed"><img src="/vitals/img/icon.svg" alt="Azentix Vitals app icon" loading="lazy" width="512" height="512"></div>
+                <div class="card-title">
+                  <h3>Azentix Vitals</h3>
+                  <p class="platforms">iPhone · Android · One-time purchase</p>
+                </div>
+              </div>
+              <p class="desc">Is your phone really OK? A one-tap health check plus 16 hands-on tests: screen, touch, speakers, cameras, buttons and sensors. Free promo codes inside.</p>
+              <div class="card-foot">
+                <span class="status status--soon">Coming to the App Store &amp; Google Play</span>
+                <span class="more">Learn more
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                  </svg>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -831,6 +864,7 @@
           <a href="/kaboom/">Kaboom</a>
           <a href="/tune/">Azentix Tune</a>
           <a href="/pulse/">Pulse</a>
+          <a href="/vitals/">Vitals</a>
         </div>
         <p class="footer-text">&copy; 2026 Azentix &middot; <a href="mailto:contact@azentix.net">contact@azentix.net</a></p>
       </div>
