@@ -98,7 +98,8 @@ def overview(lang):
     )
     if lang == "en":
         lead = "Plant crops, raise animals, build mills and bakeries and grow a small farm into a busy town. A calm game you can pick up for a minute or an evening."
-        note = "Coming to the App Store · Free to play · iPhone"
+        note = "On the App Store · Free to play · iPhone"
+        store_btn = "Download on the App Store"
         pills = ["20 crops", "4 kinds of animals", "Workshops", "100+ levels", "Plays offline", "No ads", "No data collected"]
         how_label, how_title = "How it plays", "Sow, harvest, make, sell"
         how_sub = "Everything grows in real time, also while the game is closed. Come back and your fields are ready."
@@ -116,7 +117,8 @@ def overview(lang):
         how_btn = "How it plays"
     else:
         lead = "Сій, збирай урожай, заводь тварин, будуй млини й пекарні та перетворюй маленьку ферму на жваве містечко. Спокійна гра на хвилинку чи на цілий вечір."
-        note = "Скоро в App Store · Безкоштовно · iPhone"
+        note = "В App Store · Безкоштовно · iPhone"
+        store_btn = "Завантажити в App Store"
         pills = ["20 культур", "4 види тварин", "Майстерні", "100+ рівнів", "Без інтернету", "Без реклами", "Не збирає даних"]
         how_label, how_title = "Як грати", "Посій, збери, зроби, продай"
         how_sub = "Усе росте в реальному часі, навіть коли гра закрита. Повертайся — і поля вже дозріли."
@@ -145,7 +147,11 @@ def overview(lang):
       <h1>{title_main}:<br><span class="g">{title_sub}</span></h1>
       <p class="lead">{lead}</p>
       <div class="actions">
-        <a class="btn primary" href="#how">{how_btn}</a>
+        <a class="btn primary" href="https://apps.apple.com/app/seedfarer-cozy-farm/id6838083010" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.38-3.68zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg>
+          {store_btn}
+        </a>
+        <a class="btn" href="#how">{how_btn}</a>
         <a class="btn" href="{b}/support/">{t['support']}</a>
       </div>
       <p class="note">{note}</p>
