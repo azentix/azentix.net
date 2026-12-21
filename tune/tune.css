@@ -196,3 +196,15 @@ footer .wrap { display: flex; gap: 16px; justify-content: space-between; flex-wr
 footer a { color: var(--muted); text-decoration: none; margin-left: 16px; }
 footer a:first-child { margin-left: 0; }
 footer a:hover { color: var(--text); }
+
+/* Promo codes */
+.codes { margin-top: 32px; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.codes .card:hover { transform: none; }
+.codes .card h3 { margin-top: 0; display: flex; align-items: center; gap: 10px; }
+.codes ol { margin-top: 14px; list-style: none; display: grid; gap: 8px; }
+.code { display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 12px; background: rgba(0, 0, 0, .25); border: 1px solid var(--line); }
+.code code { flex: 1; font: 600 14px/1.3 ui-monospace, 'SF Mono', Menlo, monospace; letter-spacing: .04em; word-break: break-all; }
+.code button { flex: none; font: 600 12px/1 inherit; font-family: inherit; color: var(--text); background: var(--glass); border: 1px solid var(--line); padding: 7px 12px; border-radius: 999px; cursor: pointer; }
+.code button:hover { background: rgba(255, 255, 255, .12); }
+.steps { margin-top: 12px; padding-left: 20px; color: var(--muted); font-size: 14.5px; display: grid; gap: 4px; }
+.steps a { color: var(--text); text-decoration: underline; }
