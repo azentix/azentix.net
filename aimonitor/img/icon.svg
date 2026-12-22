@@ -1,10 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a1f6e"/><stop offset="1" stop-color="#0b0a1f"/></linearGradient>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ad7ff"/><stop offset=".5" stop-color="#7c6cff"/><stop offset="1" stop-color="#ff6cb5"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#3a2a8f"/><stop offset=".55" stop-color="#1a1450"/><stop offset="1" stop-color="#0b0a1f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".55" r=".5">
+      <stop offset="0" stop-color="#7c6cff" stop-opacity=".55"/><stop offset="1" stop-color="#7c6cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="head" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#8fe9ff"/><stop offset=".5" stop-color="#8f7dff"/><stop offset="1" stop-color="#ff74bf"/>
+    </linearGradient>
+    <linearGradient id="visor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#140f3a"/><stop offset="1" stop-color="#0b0a1f"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".38"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#1a0f5a" flood-opacity=".75"/>
+    </filter>
+    <filter id="eyeglow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="sq"><rect x="100" y="100" width="824" height="824" rx="185"/></clipPath>
   </defs>
-  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
-  <rect x="16" y="16" width="480" height="480" rx="112" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="4"/>
-  <path d="M286 92 146 288h96l-22 132 146-200h-98z" fill="url(#g)"/>
-  <circle cx="392" cy="128" r="34" fill="#4ce3a6"/>
+  <g filter="url(#shadow)"><rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/></g>
+  <g clip-path="url(#sq)">
+    <rect x="100" y="100" width="824" height="824" fill="url(#glow)"/>
+    <rect x="100" y="100" width="824" height="412" fill="url(#sheen)"/>
+  </g>
+  <g filter="url(#soft)">
+    <!-- antenna -->
+    <rect x="500" y="240" width="24" height="110" rx="12" fill="#b9b0ff"/>
+    <!-- ears -->
+    <rect x="232" y="480" width="70" height="150" rx="30" fill="#7f6dff"/>
+    <rect x="722" y="480" width="70" height="150" rx="30" fill="#d06cd8"/>
+    <!-- head -->
+    <rect x="280" y="340" width="464" height="420" rx="120" fill="url(#head)"/>
+  </g>
+  <!-- visor -->
+  <rect x="338" y="420" width="348" height="210" rx="90" fill="url(#visor)"/>
+  <!-- eyes -->
+  <g filter="url(#eyeglow)" fill="#5ad7ff">
+    <rect x="412" y="478" width="56" height="94" rx="28"/>
+    <rect x="556" y="478" width="56" height="94" rx="28"/>
+  </g>
+  <!-- mouth -->
+  <rect x="452" y="672" width="120" height="22" rx="11" fill="#fff" fill-opacity=".55"/>
+  <!-- live light -->
+  <circle cx="512" cy="226" r="52" fill="#0b0a1f"/>
+  <circle cx="512" cy="226" r="38" fill="#4ce3a6" filter="url(#eyeglow)"/>
+  <rect x="100.5" y="100.5" width="823" height="823" rx="185" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="3"/>
 </svg>
