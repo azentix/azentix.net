@@ -23,7 +23,6 @@
       <a href="/tune/guide/">Guide</a>
       <a href="/tune/network/">Network</a>
       <a href="/tune/faq/">FAQ</a>
-      <a href="#promo">Promo codes</a>
       <a href="/tune/privacy/">Privacy</a>
     </nav>
   </div>
@@ -206,6 +205,14 @@
   </div>
 </footer>
 <script>
+// Opening /tune/#promo from another page: jump to the section once the page has laid out,
+// since smooth scrolling and late images can leave the browser at the top.
+(function () {
+  var id = location.hash.slice(1);
+  if (!id || id.indexOf('shot-') === 0) return;
+  var go = function () { var el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: 'instant' }); };
+  if (document.readyState === 'complete') go(); else addEventListener('load', go);
+})();
 document.querySelectorAll('.code button').forEach(function (b) {
   b.addEventListener('click', function () {
     var text = b.previousElementSibling.textContent;

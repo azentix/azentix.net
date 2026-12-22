@@ -51,7 +51,7 @@ a { color: inherit; }
 .brand img { width: 30px; height: 30px; }
 .brand small { color: var(--faint); font-weight: 500; }
 .topbar nav { margin-left: auto; display: flex; gap: 4px; flex-wrap: wrap; }
-.topbar nav a { text-decoration: none; color: var(--muted); font-size: 14px; padding: 7px 12px; border-radius: 10px; transition: background .2s, color .2s; }
+.topbar nav a { text-decoration: none; color: var(--muted); font-size: 14px; padding: 7px 12px; white-space: nowrap; border-radius: 10px; transition: background .2s, color .2s; }
 .topbar nav a:hover { color: var(--text); background: var(--glass); }
 .topbar nav a[aria-current="page"] { color: var(--text); background: rgba(124, 108, 255, .2); }
 @media (max-width: 720px) {
