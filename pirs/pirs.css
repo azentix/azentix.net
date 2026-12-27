@@ -93,3 +93,29 @@ footer p { margin: 0 0 8px; }
   .btn { width: 100%; justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* privacy, terms, support */
+.topbar nav a[aria-current] { color: #fff; background: rgba(255,255,255,.14); }
+.doc { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 56px; padding-top: 52px; }
+.doc aside { position: sticky; top: 24px; align-self: start; font-size: 15px; }
+.doc aside p { font-weight: 650; margin: 0 0 6px; padding: 0 10px; }
+.doc aside a { display: block; color: var(--soft); text-decoration: none; padding: 7px 10px; border-radius: 8px; line-height: 1.35; }
+.doc aside a:hover { color: var(--ink); background: var(--card); }
+.doc article { max-width: 44em; }
+.doc h1 { font-size: clamp(32px, 5vw, 46px); margin: 0 0 14px; }
+.doc .intro { font-size: 19px; color: var(--soft); margin: 0 0 16px; }
+.doc .langs { color: var(--soft); font-size: 15px; }
+.doc h2 { font-size: 24px; margin: 44px 0 10px; scroll-margin-top: 20px; }
+.doc article p, .doc article ul { margin: 0 0 14px; }
+.doc article ul { padding-left: 22px; }
+.doc li { margin-bottom: 8px; }
+.doc article a { color: var(--sea); text-underline-offset: 3px; overflow-wrap: anywhere; }
+@media (max-width: 860px) {
+  .doc { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 32px; }
+  .doc aside { display: none; }
+}
+@media (max-width: 640px) {
+  .topbar.docs { flex-wrap: wrap; gap: 6px; }
+  .topbar.docs nav { width: calc(100% + 16px); margin: 0 -8px; gap: 2px; flex-wrap: wrap; }
+  .topbar.docs nav a { padding: 10px 8px; }
+}
